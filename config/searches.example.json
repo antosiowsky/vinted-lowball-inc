@@ -1,0 +1,25 @@
+{
+  "currency": "PLN",
+  "sort": "newest_first",
+  "interval_seconds": 300,
+  "jitter_seconds": 45,
+  "http_timeout_seconds": 25,
+  "bootstrap_without_alerts": true,
+  "searches": [
+    {
+      "name": "Buty wspinaczkowe",
+      "query": "buty wspinaczkowe",
+      "max_price_pln": 180
+    },
+    {
+      "name": "Uprzaz wspinaczkowa",
+      "query": "uprzaz wspinaczkowa",
+      "max_price_pln": 120
+    },
+    {
+      "name": "Kask wspinaczkowy",
+      "query": "kask wspinaczkowy",
+      "max_price_pln": 150
+    }
+  ]
+}
